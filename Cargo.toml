@@ -1,0 +1,50 @@
+[package]
+name = "optimus"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Async runtime rapide et complet
+tokio = { version = "1", features = ["full"] }
+
+# Email SMTP puissant avec TLS
+lettre = { version = "0.11.18", default-features = false, features = ["smtp-transport", "tokio1-rustls-tls", "builder"] }
+
+# Génération UUIDs rapides (v4)
+uuid = { version = "1.8", features = ["v4"] }
+
+# Utilitaires (aléatoire, hashing, base64)
+rand = "0.8"
+base64 = "0.22"
+sha2 = "0.10"
+blake3 = "1"
+
+# Regex rapide (validation syntaxe email)
+regex = "1"
+
+# Parsing JSON rapide (API GPT, Cloudflare)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Logger performant
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# Chargement des variables d'environnement sécurisé
+dotenv = "0.15"
+
+# Traitement parallèle rapide
+rayon = "1"
+
+# Monitoring avancé (Prometheus)
+prometheus = "0.13"
+
+# Dates et heures précises
+chrono = "0.4"
+
+# DNS Resolver puissant (validation MX DNS)
+trust-dns-resolver = { version = "0.23.2", features = ["tokio-runtime"] }
+
+# HTTP Client pour ChatGPT et Cloudflare KV
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+
